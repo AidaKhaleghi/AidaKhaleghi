@@ -45,7 +45,7 @@ I'm an M.Sc. student in Artificial Intelligence and Robotics at **Iran Universit
 
 **Posters**
 
-- **A. Khaleghi**, M. Shamsipoor. *Which Widths Matter in an Autoencoder? Bottleneck Size, Intrinsic Dimension, and Seed Noise.* Poster at the Winter Seminar Series (*WSS*), Sharif University of Technology, December 2026.
+- M. Shamsipoor, **A. Khaleghi**. *Which Widths Matter in an Autoencoder? Bottleneck Size, Intrinsic Dimension, and Seed Noise.* Poster at the Winter Seminar Series (*WSS*), Sharif University of Technology, December 2026.
 
 ---
 
