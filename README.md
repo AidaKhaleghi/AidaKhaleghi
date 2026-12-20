@@ -51,6 +51,7 @@ I'm an M.Sc. student in Artificial Intelligence and Robotics at **Iran Universit
 
 **🧪 Computational Biology & Drug Discovery**
 
+- **[Spatial Transcriptomics of the Human Lymph Node](https://github.com/AidaKhaleghi/lymph-node-spatial)** — End-to-end analysis of a 10x Visium lymph node section: QC, Leiden clustering, cell2location deconvolution of 34 cell types from a single-cell reference, Moran's I, and neighbourhood enrichment. It recovers eight tissue regions and five cellular niches, and shows that B- and T-cell compartments avoid each other (z = −24).
 - **[Perturbench](https://github.com/AidaKhaleghi/Perturbench)** — Benchmarks a CPA-style conditional VAE against additive and mean baselines for predicting unseen double gene perturbations (Norman 2019 Perturb-seq), with 5 seeds and bootstrap CIs. The additive baseline wins (MSE 0.045 vs. 0.057), and CPA fails on perturbations unlike those seen in training.
 - **[Drug-Drug Interaction Prediction with GNNs](https://github.com/AidaKhaleghi/Drug-Drug-Interaction_GNN)** — Link prediction on the `ogbl-ddi` graph with a GraphSAGE encoder and MLP pair scorer. Test Hits@20 of 0.896 on 500 drugs and 0.845 on 2,134 drugs without retuning.
 
@@ -79,6 +80,7 @@ I'm an M.Sc. student in Artificial Intelligence and Robotics at **Iran Universit
 
 - **[Single-Cell Best Practices](https://github.com/AidaKhaleghi/single-cell-best-practices)** — My fork of the Theis lab's open book, which I'm working through from preprocessing and clustering to perturbation and spatial analysis.
 - **[Advanced Bioinformatics](https://github.com/AidaKhaleghi/Advanced-Bioinformatics)** — My fork of a hands-on roadmap from Linux, Python and R to RNA-seq, genomics and Bioconductor.
+- **[Practical Biopython Course](https://github.com/AidaKhaleghi/practical-biopython-course)** — My fork of a 12-notebook Biopython course that follows the drug target EGFR from sequence to BLAST, alignments, phylogenetics and its drug-bound structure.
 
 <p align="center"><i>See <a href="https://github.com/AidaKhaleghi?tab=repositories">all repositories →</a></i></p>
 
@@ -92,7 +94,7 @@ I'm an M.Sc. student in Artificial Intelligence and Robotics at **Iran Universit
 
 **Computational Biology & Graph ML**
 
-<img src="https://img.shields.io/badge/Scanpy-1B9E77?style=for-the-badge" /> <img src="https://img.shields.io/badge/AnnData-2E7D32?style=for-the-badge" /> <img src="https://img.shields.io/badge/PyTorch%20Geometric-3C2179?style=for-the-badge&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/NetworkX-4B8BBE?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Scanpy-1B9E77?style=for-the-badge" /> <img src="https://img.shields.io/badge/AnnData-2E7D32?style=for-the-badge" /> <img src="https://img.shields.io/badge/Squidpy-3A7CA5?style=for-the-badge" /> <img src="https://img.shields.io/badge/cell2location-6A4C93?style=for-the-badge" /> <img src="https://img.shields.io/badge/PyTorch%20Geometric-3C2179?style=for-the-badge&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/NetworkX-4B8BBE?style=for-the-badge" />
 
 **Machine Learning & Deep Learning**
 
