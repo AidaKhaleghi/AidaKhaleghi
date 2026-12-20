@@ -23,8 +23,7 @@
 </p>
 
 <p align="center">
-  <i>Interpretable machine learning for biomedical data, from medical images to single-cell and spatial omics 🧬</i><br/>
-  <b>🎓 Applying for PhD positions starting in 2027</b>
+  <i>Interpretable machine learning for biomedical data, from medical images to single-cell and spatial omics 🧬</i>
 </p>
 
 ---
@@ -34,16 +33,19 @@
 I'm an M.Sc. student in Artificial Intelligence and Robotics at **Iran University of Science and Technology (IUST)**, working in the Data Mining Lab with Prof. Behrouz Minaei-Bidgoli and Dr. Maryam Amoozegar. I hold a B.Sc. in Computer Engineering from Shahid Bahonar University of Kerman.
 
 - 🩻 **Now — Interpretable models for medical imaging.** My thesis, *"Deep Unfolding-Based Anomaly Detection in Medical Imaging,"* unfolds robust PCA into a trainable network with convolutional and attention modules, evaluated on brain MRI (BraTS).
-- 🎥 **Also — Online, unsupervised video segmentation.** At Kerman Graduate University of Technology, I extended a tensor-based moving object segmentation method into a hybrid ConvLSTM/CNN network that learns online without labels, improving F-measure by 0.1+ on LASIESTA and CDNet2014.
-- 🧬 **Next — Machine learning for computational biology.** This is where I want to do my PhD: **single-cell and spatial omics**, **perturbation response modeling**, **foundation models for biology**, and **interpretable models of biological systems**. I'm learning the biology from the ground up through coursework and hands-on projects.
+- 🎥 **Also — Online, unsupervised background subtraction.** At Kerman Graduate University of Advanced Technology, I developed LOFT, which combines a low-rank CP background model with ConvLSTM and CNN modules trained fully online without labels. It achieved the best F-measure among five online methods on LASIESTA and was accepted at ICSPIS 2026.
 - 📝 **Before — NLP.** My B.Sc. project adapted a heterogeneous graph neural network for Persian sentiment analysis (grade 20/20).
 
 ---
 
 ### 📄 Publications
 
-- **A. Khaleghi**, M. Amoozegar. *Online Unsupervised Hybrid Network for Moving Object Segmentation in Videos.* Manuscript in preparation, 2026.
+- **A. Khaleghi**, M. Amoozegar, M. Shamsipoor, B. Minaei-Bidgoli. *Online Unsupervised Background Subtraction via Low-Rank CP Decomposition with Deep Temporal and Foreground Estimation.* Accepted at the 12th International Conference on Signal Processing and Intelligent Systems (*ICSPIS*), IEEE, 2026.
 - A. Ghasemi, B. Minaei-Bidgoli, **A. Khaleghi**. *Universal Noise Augmentation (UNA): A Language-Agnostic Framework for Robust Multilingual Text Classification.* Under review at *Machine Learning with Applications*, 2026. [[Preprint]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7513373)
+
+**Posters**
+
+- **A. Khaleghi**, M. Shamsipoor. *Which Widths Matter in an Autoencoder? Bottleneck Size, Intrinsic Dimension, and Seed Noise.* Poster at the Winter Seminar Series (*WSS*), Sharif University of Technology, December 2026.
 
 ---
 
