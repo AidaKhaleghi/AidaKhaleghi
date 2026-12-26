@@ -32,20 +32,20 @@
 
 I'm an M.Sc. student in Artificial Intelligence and Robotics at **Iran University of Science and Technology (IUST)**, working in the Data Mining Lab with Prof. Behrouz Minaei-Bidgoli and Dr. Maryam Amoozegar. I hold a B.Sc. in Computer Engineering from Shahid Bahonar University of Kerman.
 
-- 🩻 **Now — Interpretable models for medical imaging.** My thesis, *"Deep Unfolding-Based Anomaly Detection in Medical Imaging,"* unfolds robust PCA into a trainable network with convolutional and attention modules, evaluated on brain MRI (BraTS).
-- 🎥 **Also — Online, unsupervised background subtraction.** At Kerman Graduate University of Advanced Technology, I developed LOFT, which combines a low-rank CP background model with ConvLSTM and CNN modules trained fully online without labels. It achieved the best F-measure among five online methods on LASIESTA and was accepted at ICSPIS 2026.
+- 🩻 **Now — Interpretable models for medical imaging.** My thesis, *"Deep Unfolding-Based Anomaly Detection in Medical Imaging,"* unfolds Robust PCA into an interpretable network with convolutional and attention modules for unsupervised anomaly detection in brain MRI. Results so far on BraTS2021: 77.3 pixel Average Precision and 70.9 best Dice score.
+- 🎥 **Also — Online, unsupervised background subtraction.** At Kerman Graduate University of Advanced Technology, I developed LOFT, which combines a low-rank ConvLSTM background model with a CNN that extracts moving objects, trained frame by frame without labels. It achieved the best average F-measure among online subspace methods on LASIESTA, runs at 9.6 FPS on a CPU, and was accepted at ICSPIS 2026.
 - 📝 **Before — NLP.** My B.Sc. project adapted a heterogeneous graph neural network for Persian sentiment analysis (grade 20/20).
 
 ---
 
 ### 📄 Publications
 
-- **A. Khaleghi**, M. Amoozegar, M. Shamsipoor, B. Minaei-Bidgoli. *Online Unsupervised Background Subtraction via Low-Rank CP Decomposition with Deep Temporal and Foreground Estimation.* Accepted at the 12th International Conference on Signal Processing and Intelligent Systems (*ICSPIS*), IEEE, 2026.
+- **A. Khaleghi**, M. Amoozegar, M. Shamsipoor, B. Minaei-Bidgoli. *Online Unsupervised Background Subtraction via Low-Rank CP Decomposition with Deep Temporal and Foreground Estimation.* Accepted for presentation at the 12th International Conference on Signal Processing and Intelligent Systems (*ICSPIS*), IEEE, Shahrood, Iran, December 2026.
 - A. Ghasemi, B. Minaei-Bidgoli, **A. Khaleghi**. *Universal Noise Augmentation (UNA): A Language-Agnostic Framework for Robust Multilingual Text Classification.* Under review at *Machine Learning with Applications*, 2026. [[Preprint]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7513373)
 
 **Posters**
 
-- M. Shamsipoor, **A. Khaleghi**. *Which Widths Matter in an Autoencoder? Bottleneck Size, Intrinsic Dimension, and Seed Noise.* Poster at the Winter Seminar Series (*WSS*), Sharif University of Technology, December 2026.
+- M. Shamsipoor, **A. Khaleghi**, M. Eftekhari. *Which Widths Matter in an Autoencoder? Bottleneck Size, Intrinsic Dimension, and Seed Noise.* Poster at the Winter Seminar Series (*WSS*), Sharif University of Technology, December 2026.
 
 ---
 
@@ -55,11 +55,11 @@ I'm an M.Sc. student in Artificial Intelligence and Robotics at **Iran Universit
 
 - **[Spatial Transcriptomics of the Human Lymph Node](https://github.com/AidaKhaleghi/lymph-node-spatial)** — End-to-end analysis of a 10x Visium lymph node section: QC, Leiden clustering, cell2location deconvolution of 34 cell types from a single-cell reference, Moran's I, and neighbourhood enrichment. It recovers eight tissue regions and five cellular niches, and shows that B- and T-cell compartments avoid each other (z = −24).
 - **[Perturbench](https://github.com/AidaKhaleghi/Perturbench)** — Benchmarks a CPA-style conditional VAE against additive and mean baselines for predicting unseen double gene perturbations (Norman 2019 Perturb-seq), with 5 seeds and bootstrap CIs. The additive baseline wins (MSE 0.045 vs. 0.057), and CPA fails on perturbations unlike those seen in training.
-- **[Drug-Drug Interaction Prediction with GNNs](https://github.com/AidaKhaleghi/Drug-Drug-Interaction_GNN)** — Link prediction on the `ogbl-ddi` graph with a GraphSAGE encoder and MLP pair scorer. Test Hits@20 of 0.896 on 500 drugs and 0.845 on 2,134 drugs without retuning.
+- **[Drug-Drug Interaction Prediction with GNNs](https://github.com/AidaKhaleghi/Drug-Drug-Interaction_GNN)** — Link prediction on the `ogbl-ddi` graph with GraphSAGE implemented from scratch and an MLP pair scorer. Test Hits@20 of 0.896 on 500 drugs and 0.845 on 2,134 drugs without retuning.
 
 **🩻 Medical Imaging**
 
-- **[Breast Tumor Segmentation](https://github.com/AidaKhaleghi/Breast_Tumor_Segmentation)** — Multi-task MONAI U-Net for breast ultrasound (BUS-BRA) that jointly segments tumors and classifies them as benign or malignant. 0.82 Dice and 0.84 ROC-AUC on a held-out test set.
+- **[Breast Tumor Segmentation](https://github.com/AidaKhaleghi/Breast_Tumor_Segmentation)** — Multi-task MONAI U-Net for breast ultrasound (BUS-BRA) that jointly segments tumors and classifies them as benign or malignant. 0.82 Dice and 0.84 ROC-AUC on 386 held-out images.
 
 **🧠 Generative & Representation Learning**
 
